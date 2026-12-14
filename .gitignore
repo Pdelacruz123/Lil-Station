@@ -1,0 +1,11 @@
+# Salida de compilación (CMake / Visual Studio)
+build/
+out/
+.vs/
+*.user
+
+# Modelos y audio de prueba
+models/
+*.m4a
+*.mp3
+*.wav
