@@ -1,13 +1,53 @@
-# Lil Station
+<p align="center">
+  <img src="docs/logo.png" width="128" height="128" alt="Lil Station logo">
+</p>
 
-**Listen to long lectures and talks in the background, with a live transcript, using almost no memory.**
+<h1 align="center">Lil Station</h1>
+
+<p align="center">
+  <b>Listen to long lectures and talks in the background, with a live transcript, using almost no memory.</b>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3DA639?logo=opensourceinitiative&logoColor=white"></a>
+  <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4">
+  <img alt="Status: early development" src="https://img.shields.io/badge/status-early%20development-orange">
+  <img alt="100% local, no telemetry" src="https://img.shields.io/badge/100%25%20local-no%20telemetry-2ea44f">
+  <img alt="RAM: about 2 MB idle" src="https://img.shields.io/badge/RAM-~2%20MB%20idle-6f42c1">
+</p>
+
+<p align="center">
+  <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white">
+  <img alt="Win32 API" src="https://img.shields.io/badge/Win32-API-0078D4">
+  <img alt="MSVC" src="https://img.shields.io/badge/MSVC-Visual%20Studio%202026-5C2D91">
+  <a href="https://cmake.org"><img alt="CMake 3.28+" src="https://img.shields.io/badge/CMake-3.28%2B-064F8C?logo=cmake&logoColor=white"></a>
+  <img alt="Media Foundation and WASAPI" src="https://img.shields.io/badge/audio-Media%20Foundation%20%2B%20WASAPI-0078D4">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ggml-org/whisper.cpp"><img alt="whisper.cpp v1.9.6" src="https://img.shields.io/badge/whisper.cpp-v1.9.6-333333"></a>
+  <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"><img alt="NVIDIA Parakeet TDT 0.6B v3" src="https://img.shields.io/badge/NVIDIA-Parakeet%20TDT%200.6B%20v3-76B900?logo=nvidia&logoColor=white"></a>
+  <a href="https://huggingface.co/ggml-org/parakeet-GGUF"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/model-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
+  <a href="https://github.com/yt-dlp/yt-dlp"><img alt="yt-dlp" src="https://img.shields.io/badge/downloads-yt--dlp-red"></a>
+  <a href="https://deno.com"><img alt="Deno" src="https://img.shields.io/badge/Deno-runtime-000000?logo=deno&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#requirements">Requirements</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="#default-hotkeys">Hotkeys</a> ·
+  <a href="#building-from-source">Build</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
+
+---
 
 Lil Station is a tiny, open-source Windows app that runs 100% on your PC. Paste a link (YouTube or any other site [yt-dlp](https://github.com/yt-dlp/yt-dlp) supports) and it downloads **only the audio**. Then it plays it in the background with global hotkeys and builds a **timestamped transcript** you can follow along with or click to jump around. It also works offline with audio files you already have.
 
 It was made for one situation: you want to listen to a 2-hour class, but your PC is busy with something heavy (a game, a render, a compile, a VM) and a browser tab with a video is too much. Lil Station uses about **2 MB of RAM** while idle and **~6 MB while playing**.
 
 > **Status: early development.** There is no release yet; you can build it from source (see below). The interface is in Spanish for now. An English UI is one of the contributions we'd love to have (see [Contributing](#contributing)).
-
 ---
 
 ## Features
